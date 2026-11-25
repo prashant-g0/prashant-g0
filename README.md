@@ -21,7 +21,7 @@
 - 🎓 CS major, final year - building things that outlive the semester
 - 🏆 Smart India Hackathon '25 Finalist
 - 💻 Software Development Intern (Backend)
-- 💻 Explore my workshops at [Prash Coder Workshop](https://prash-coder-workshops.vercel.app/workshops)
+- 💻 Portfolio [https://prashg0.vercel.app/](https://prashg0.vercel.app/)
 - 📫 Reach me at [mail.prashantg0@gmail.com](mailto:mail.prashantg0@gmail.com)
 - ⚡ Fun fact: `git commit -m "small fix"` → 47 files changed 😆
 
