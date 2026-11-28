@@ -1,4 +1,3 @@
-<!-- ═══════════════════════ HEADER ═══════════════════════ -->
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:39D353,100:0d1117&height=220&section=header&text=Prashant%20G&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20Builder%20%E2%80%A2%20Shipper&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="header" />
@@ -37,17 +36,6 @@ const prashant = {
   funFact: `git commit -m "small fix" → 47 files changed 😆`,
 };
 ```
-
-<details>
-<summary><b>🎯 Currently focused on (click to expand)</b></summary>
-<br/>
-
-- 🔨 Building and polishing **urll.io**, a full-featured URL shortener
-- 🌱 Going deeper into backend architecture, auth flows and system design
-- 🚀 Shipping small, real products rather than tutorial clones
-- 🧠 Sharpening DSA on LeetCode alongside project work
-
-</details>
 
 ---
 
@@ -93,19 +81,9 @@ const prashant = {
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=prashant-g0&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=7" alt="trophies" />
-
 </div>
 
 ---
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=prashant-g0&bg_color=0d1117&color=39D353&line=39D353&point=ffffff&area=true&area_color=39D353&hide_border=true" alt="activity graph" width="100%" />
-
-</div>
 
 ### 🐍 The Contribution Snake
 
@@ -158,32 +136,6 @@ const prashant = {
     </td>
   </tr>
 </table>
-
-<div align="center">
-
-<a href="https://github.com/prashant-g0/breast-cancer-detection-using-machine-learning">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=prashant-g0&repo=breast-cancer-detection-using-machine-learning&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=39D353&icon_color=39D353" alt="repo card" />
-</a>
-
-</div>
-
----
-
-## 🧭 Developer Journey
-
-```mermaid
-timeline
-    title Building in public
-    section Learning
-        Fundamentals : Python, JS, DSA
-        Web Dev : React, Next.js, TypeScript
-    section Shipping
-        Projects : urllio, Blush, Bhojnalaya, Breast Cancer ML
-        Backend : Flask, FastAPI, Django, PHP
-    section Recognition
-        2025 : Smart India Hackathon Finalist
-        Now : Backend Intern, Final-year CS, building urll.io
-```
 
 ---
 
