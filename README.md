@@ -45,7 +45,7 @@ const prashant = {
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=py,js,ts,php&theme=dark" alt="languages" />
+<img src="https://skillicons.dev/icons?i=py,go,js,ts,php,c,cpp,java&theme=dark" alt="languages" />
 
 **Frontend**
 
